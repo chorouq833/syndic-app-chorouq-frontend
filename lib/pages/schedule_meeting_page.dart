@@ -194,7 +194,7 @@ class ScheduleMeetingPage extends StatelessWidget {
                               );
                             },
                             icon: Icon(Icons.list),
-                            label: Text("Voir toutes les réunions"),
+                            label: Text("voir toutes les réunions"),
                             style: TextButton.styleFrom(
                               foregroundColor: const Color.fromARGB(255, 75, 160, 173),
                             ),

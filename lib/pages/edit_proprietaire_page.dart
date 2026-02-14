@@ -109,9 +109,11 @@ class _EditProprietairePageState extends State<EditProprietairePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Modifier le propriétaire'),
-      ),
+     appBar: AppBar(
+  title: Text('Modifier le propriétaire'),
+  backgroundColor: const Color.fromARGB(255, 45, 46, 46), 
+  foregroundColor: Colors.white,
+),
       body: SingleChildScrollView(
         padding: EdgeInsets.all(16.0),
         child: Form(
@@ -184,10 +186,15 @@ class _EditProprietairePageState extends State<EditProprietairePage> {
                 onPressed: _isLoading ? null : _updateProprietaire,
                 child: _isLoading
                     ? CircularProgressIndicator()
-                    : Text('Mettre à jour'),
-                style: ElevatedButton.styleFrom(
-                  padding: EdgeInsets.symmetric(vertical: 16.0),
-                ),
+                    : Text(
+          'Mettre à jour',
+          style: TextStyle(color: Colors.white), // couleur du texte
+        ),
+                    
+                 style: ElevatedButton.styleFrom(
+    backgroundColor: const Color.fromARGB(255, 45, 46, 46), // couleur du bouton
+    padding: EdgeInsets.symmetric(vertical: 16.0),
+  ),
               ),
             ],
           ),

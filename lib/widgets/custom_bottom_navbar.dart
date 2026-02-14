@@ -37,11 +37,11 @@ class CustomBottomNavBar extends StatelessWidget {
             ? [
                 // Syndic navigation items
                 SalomonBottomBarItem(icon: Icon(Icons.home), title: Text("Accueil"), selectedColor: Colors.blue),
-                SalomonBottomBarItem(icon: Icon(Icons.business), title: Text("Propriétaires"), selectedColor: Colors.blue),
+                SalomonBottomBarItem(icon: Icon(Icons.business), title: Text("Pr"), selectedColor: Colors.blue),
                 SalomonBottomBarItem(icon: Icon(Icons.euro), title: Text("Charges"), selectedColor: Colors.blue),
                 SalomonBottomBarItem(icon: Icon(Icons.payments), title: Text("Paiements"), selectedColor: Colors.blue),
                 SalomonBottomBarItem(icon: Icon(Icons.groups), title: Text("Réunions"), selectedColor: Colors.blue),
-                SalomonBottomBarItem(icon: Icon(Icons.settings), title: Text("Paramètres"), selectedColor: Colors.blue),
+                SalomonBottomBarItem(icon: Icon(Icons.settings), title: Text("Prmètres"), selectedColor: Colors.blue),
               ]
             : [
                 // Proprietaire navigation items

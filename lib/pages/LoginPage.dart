@@ -241,23 +241,7 @@ class _LoginPageState extends State<LoginPage> {
                     ),
                   ),
                   const SizedBox(height: 10),
-                  // Lien "Mot de passe oublié ?"
-                  Center(
-                    child: TextButton(
-                      onPressed: () {
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          const SnackBar(
-                            content: Text("Vérifiez votre Gmail"),
-                          ),
-                        );
-                      },
-                      child: const Text(
-                        "Mot de passe oublié ?",
-                        style: TextStyle(color: Colors.black, fontSize: 14),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 10),
+                  
                 ],
               ),
             ),
